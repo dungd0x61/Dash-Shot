@@ -8,7 +8,7 @@
 
 ### ⚡ Siêu nhẹ · Chụp nhanh · Vẽ ngay trên ảnh
 
-**Chỉ một file, tải khoảng 1,2 MB, mở là dùng**
+**Chỉ một file, tải khoảng 2 MB, mở là dùng**
 
 [![Phiên bản](https://img.shields.io/github/v/release/dungd0x61/Dash-Shot?label=phi%C3%AAn%20b%E1%BA%A3n&color=2b7df5)](https://github.com/dungd0x61/Dash-Shot/releases/latest)
 [![Lượt tải](https://img.shields.io/github/downloads/dungd0x61/Dash-Shot/total?label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2dd4bf)](https://github.com/dungd0x61/Dash-Shot/releases)
@@ -28,7 +28,7 @@ DashShot là phần mềm chụp màn hình và quay video màn hình cho máy t
 
 ## ⚡ Vì sao chọn DashShot?
 
-- 🍃 **Rất nhẹ:** file tải khoảng 1,2 MB, chạy trực tiếp, không cần cài đặt
+- 🍃 **Rất nhẹ:** file tải khoảng 2 MB, chạy trực tiếp, không cần cài đặt
 - 🚀 **Nhanh:** nhấn một phím, kéo chọn vùng, dán ngay
 - 🎬 **Hai trong một:** chụp ảnh và quay video trong cùng một app
 
