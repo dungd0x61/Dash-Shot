@@ -8,7 +8,7 @@
 
 ### ⚡ Super light · Quick capture · Draw on the shot
 
-**A single file, about 1.2 MB to download, just open and use**
+**A single file, about 2 MB to download, just open and use**
 
 [![Version](https://img.shields.io/github/v/release/dungd0x61/Dash-Shot?label=version&color=2b7df5)](https://github.com/dungd0x61/Dash-Shot/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/dungd0x61/Dash-Shot/total?label=downloads&color=2dd4bf)](https://github.com/dungd0x61/Dash-Shot/releases)
@@ -28,7 +28,7 @@ DashShot takes screenshots and records the screen on Windows PCs. Drag to select
 
 ## ⚡ Why DashShot?
 
-- 🍃 **Very light:** about 1.2 MB to download, runs directly, nothing to install
+- 🍃 **Very light:** about 2 MB to download, runs directly, nothing to install
 - 🚀 **Quick:** press a key, drag a region, paste it
 - 🎬 **Two in one:** screenshots and video recording in the same app
 
