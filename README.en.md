@@ -16,7 +16,7 @@
 
 ## [⬇️ Download the latest version](https://github.com/dungd0x61/Dash-Shot/releases/latest)
 
-Unzip and run `dashshot.exe`. No installation needed.
+Unzip and run `DashShot.exe`. No installation needed.
 
 <img src="images/chup-en.png" width="880" alt="DashShot, a screenshot and annotation tool for Windows">
 
@@ -41,7 +41,7 @@ DashShot takes screenshots and records the screen on Windows PCs. Drag to select
 | 💾 **Copy and save** | `Ctrl+C` to paste right away, `Ctrl+S` to save, `Ctrl+D` to quick-save |
 | 🎬 **Screen recording** | A region or the full screen, press `Shift+PrtSc`, with pause, saved as MP4 |
 | 🔊 **Audio** | Computer sound and microphone, switched separately |
-| 📌 **System tray** | Stays in the tray, can start with Windows |
+| 📌 **System tray** | Stays in the tray, can start with Windows (turn it on in Settings) |
 | 🌗 **Interface** | Light / dark / follow Windows, English / Vietnamese |
 
 ## 🌗 Light and dark themes

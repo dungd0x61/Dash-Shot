@@ -16,7 +16,7 @@
 
 ## [⬇️ Tải bản mới nhất](https://github.com/dungd0x61/Dash-Shot/releases/latest)
 
-Giải nén rồi chạy `dashshot.exe`, không cần cài đặt.
+Giải nén rồi chạy `DashShot.exe`, không cần cài đặt.
 
 <img src="images/chup-vi.png" width="880" alt="DashShot, phần mềm chụp màn hình và vẽ lên ảnh cho Windows">
 
@@ -41,7 +41,7 @@ DashShot là phần mềm chụp màn hình và quay video màn hình cho máy t
 | 💾 **Chép và lưu** | `Ctrl+C` để dán ngay, `Ctrl+S` lưu file, `Ctrl+D` lưu nhanh |
 | 🎬 **Quay video** | Một vùng hoặc toàn màn hình, nhấn `Shift+PrtSc`, có tạm dừng, ra file MP4 |
 | 🔊 **Thu âm** | Tiếng máy tính và micro, bật/tắt riêng |
-| 📌 **Khay hệ thống** | Chạy gọn dưới khay, có thể khởi động cùng Windows |
+| 📌 **Khay hệ thống** | Chạy gọn dưới khay, khởi động cùng Windows (bật trong Cài đặt) |
 | 🌗 **Giao diện** | Sáng / tối / theo Windows, tiếng Việt / English |
 
 ## 🌗 Nền sáng và nền tối
