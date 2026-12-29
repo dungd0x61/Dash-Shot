@@ -60,5 +60,5 @@ DashShot là phần mềm chụp màn hình và quay video màn hình cho máy t
 
 - Nếu Windows hiện bảng **"Windows protected your PC"**: bấm **More info** → **Run anyway** (app chưa được ký số).
 - Nếu `PrtSc` mở công cụ của Windows: vào **Settings → Accessibility → Keyboard**, tắt **Use the Print screen key to open screen capture**, rồi mở lại app.
-- Cập nhật: mở file bản mới, app tự thay bản đang chạy và giữ nguyên cài đặt.
+- Cập nhật: vào **Cài đặt** → **Kiểm tra bản mới**, có bản mới thì bấm lần nữa. App tự tải, mở lại và giữ nguyên cài đặt.
 - Ứng dụng mặc định là tiếng Việt, đổi sang English trong **Cài đặt**.

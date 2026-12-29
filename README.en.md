@@ -60,5 +60,5 @@ DashShot takes screenshots and records the screen on Windows PCs. Drag to select
 
 - If Windows shows **"Windows protected your PC"**: click **More info** → **Run anyway** (the app is not code-signed).
 - If `PrtSc` opens the Windows tool instead: go to **Settings → Accessibility → Keyboard**, turn off **Use the Print screen key to open screen capture**, then reopen the app.
-- To update, open the new file. It replaces the running version and keeps your settings.
+- To update, open **Settings** → **Check for updates**, then press again when a new version is found. The app downloads it, reopens and keeps your settings.
 - The app starts in Vietnamese. To switch, click **Cài đặt** (Settings) and choose **English**.
